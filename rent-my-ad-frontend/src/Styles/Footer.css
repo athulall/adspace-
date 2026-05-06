@@ -1,0 +1,84 @@
+.footer {
+  background-color: #ffffff; /* white background */
+  color: #111827;            /* dark text */
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 25px 40px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.08); /* subtle elevated shadow */
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.footer-brand h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #111827;
+  letter-spacing: 1px;
+}
+
+.footer-brand p {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.footer-links h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: 0.5px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  font-size: 13px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.footer-links li::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: #2563eb;
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+}
+
+.footer-links li:hover {
+  color: #2563eb;
+}
+
+.footer-links li:hover::after {
+  width: 100%;
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #9ca3af;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 15px;
+}

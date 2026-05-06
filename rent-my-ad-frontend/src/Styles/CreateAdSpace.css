@@ -1,0 +1,59 @@
+.create-adspace-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #0f172a; /* same dark background */
+  color: #e5e7eb;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #f9fafb;
+}
+
+.create-adspace-card {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #020617;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.form-group input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  background-color: #020617;
+  color: #f9fafb;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: #6b7280;
+}
+
+.form-group input:focus {
+  border-color: #38bdf8;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: 10px;
+}

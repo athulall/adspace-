@@ -1,0 +1,127 @@
+/* Root theme variables */
+:root {
+  --primary: #2563eb;
+  --secondary: #1e293b;
+  --accent: #22c55e;
+  --bg-light: #f8fafc;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+  --card-bg: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Main section */
+.about {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 80px 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-dark);
+}
+
+/* Hero section */
+.about-hero {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color:#313454;
+  margin-bottom: 16px;
+}
+
+.about-hero p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+/* Content grid */
+.about-content {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card design */
+.about-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Accent border animation */
+.about-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--primary), var(--accent));
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Card titles */
+.about-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: var(--primary);
+}
+
+/* Text */
+.about-card p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* List */
+.about-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-card ul li {
+  padding-left: 24px;
+  margin-bottom: 12px;
+  position: relative;
+  color: var(--text-dark);
+}
+
+/* Custom bullet */
+.about-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Full width card */
+.about-card.full {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .about {
+    padding: 60px 16px;
+  }
+}

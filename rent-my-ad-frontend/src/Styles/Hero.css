@@ -1,0 +1,103 @@
+.hero {
+  min-height: calc(110vh - 70px);
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+
+  /* Background Image */
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0),
+      rgba(255, 255, 255, 0)
+    ),
+    url('../assets/hero-bg.jpg');
+
+  background-size: cover;
+  background-position: center 15%;
+  background-repeat: no-repeat;
+
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+/* Text contrast */
+.hero-content h1 {
+  color: #ffffff;
+}
+
+.hero-content p {
+  color: #e5e7eb;
+}
+
+
+.hero-content {
+  max-width: 500px;
+  background-color: rgba(255, 255, 255, 0.385);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  text-align: center;
+  height: 290px;
+  transform: translateY(-100px);
+  
+  
+  
+  
+  
+}
+
+.hero-content h1 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #424a56;
+  margin-bottom: 20px;
+  
+
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #4b5563;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.primary-btn {
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.primary-btn:hover {
+  background-color: #1e40af;
+}
+
+.secondary-btn {
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  background-color: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.secondary-btn:hover {
+  background-color: #2563eb;
+  color: white;
+}
